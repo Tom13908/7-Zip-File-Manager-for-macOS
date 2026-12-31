@@ -1,11 +1,13 @@
+**English** | [简体中文](README.zh-CN.md)
+
 <div align="center">
 
 <img src="images/icon.png" width="112" alt="7-Zip File Manager icon">
 
 # 7-Zip File Manager
 
-**The official 7-Zip engine, in the File Manager layout you already know.**
-Browse, extract, create and edit archives in a native AppKit app, with two panels and the same toolbar and function keys as the Windows original.
+**A minimal native front end for the official 7-Zip engine, in the File Manager layout you already know.**
+Browse, extract, create and edit archives in a small AppKit app — two panels, the same toolbar and the same function keys as the Windows original.
 
 ![macOS 13.0+](https://img.shields.io/badge/macOS-13.0%2B-black?logo=apple)
 ![Swift + AppKit](https://img.shields.io/badge/Swift-AppKit-F05138?logo=swift&logoColor=white)
@@ -23,8 +25,9 @@ Browse, extract, create and edit archives in a native AppKit app, with two panel
 
 ## Why this app
 
-- **The real 7-Zip engine.** The official 26.03 `7zz` is built into the app. Every format the engine reads — 7z, zip, rar, tar, gz, bz2, xz, zst, iso, dmg, cab, wim, deb, rpm, and more — runs through it, with nothing else to install.
+- **The real 7-Zip engine.** The official 26.03 `7zz` is built into the app. Every format the engine reads — 7z, zip, rar, tar, gz, bz2, xz, zst, iso, dmg, cab, wim, deb, rpm, and more — runs through it.
 - **The layout you already know.** Toolbar, address bar, two panels (`F9`) and the `F2`–`F9` function keys match the official 7-Zip File Manager. There is no new interaction model to learn.
+- **Minimal by design.** Swift + AppKit, no SwiftUI and no third-party dependencies. One DMG, one app bundle; the engine is inside it, so there is nothing else to install.
 - **Smart Extract.** A macOS-only command that reads the archive's top-level layout and decides whether to wrap the contents in an "archive name" folder or unpack them in place.
 - **A good macOS citizen.** Five Finder services, dragging files in and out, and archive types registered as an alternate handler — your current default app stays the default.
 
@@ -69,12 +72,11 @@ The engine ships inside the app (`Contents/Resources/7zz`). No separate 7-Zip in
 ## Documentation
 
 - [User guide](docs/USAGE.md) — Finder services, Smart Extract rules, overwrite behaviour, startup location, hidden items, keyboard shortcuts, uninstall.
-- [简体中文 README](README.zh-CN.md) and [使用说明](docs/USAGE.zh-CN.md)
 - [DEVELOPING.md](DEVELOPING.md) (Chinese) — source layout, build and test scripts, automation flags.
 
 ## Build from source
 
-You need the Xcode Command Line Tools and Python 3 for the build scripts.
+There are no third-party dependencies. Building needs the Xcode Command Line Tools, plus Python 3 for the packaging scripts.
 
 ```sh
 git clone https://github.com/Tom13908/7-Zip-File-Manager-for-macOS.git

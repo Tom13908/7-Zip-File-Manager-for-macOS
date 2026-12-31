@@ -1,11 +1,13 @@
+**简体中文** | [English](README.md)
+
 <div align="center">
 
 <img src="images/icon.png" width="112" alt="7-Zip File Manager 图标">
 
 # 7-Zip File Manager
 
-**官方 7-Zip 引擎，熟悉的文件管理器布局。**
-原生 AppKit 应用：浏览、解压、压缩、编辑归档；双面板，工具栏与功能键沿用 Windows 原版。
+**极简的原生外壳，装着官方 7-Zip 引擎，布局仍是熟悉的那一套。**
+一个小巧的 AppKit 应用：浏览、解压、压缩、编辑归档；双面板，工具栏与功能键同 Windows 原版。
 
 ![macOS 13.0+](https://img.shields.io/badge/macOS-13.0%2B-black?logo=apple)
 ![Swift + AppKit](https://img.shields.io/badge/Swift-AppKit-F05138?logo=swift&logoColor=white)
@@ -23,8 +25,9 @@
 
 ## 为什么选它
 
-- **引擎就是官方 7-Zip。** 官方 26.03 的 `7zz` 内置在应用里。引擎能读的格式——7z、zip、rar、tar、gz、bz2、xz、zst、iso、dmg、cab、wim、deb、rpm 等——都走它，不用再装别的。
+- **引擎就是官方 7-Zip。** 官方 26.03 的 `7zz` 内置在应用里。引擎能读的格式——7z、zip、rar、tar、gz、bz2、xz、zst、iso、dmg、cab、wim、deb、rpm 等——都走它。
 - **布局不用重新学。** 工具栏、地址栏、双面板（`F9`）以及 `F2`–`F9` 功能键都与官方 Windows 版 7-Zip File Manager 一致，没有新的操作模型要记。
+- **极简设计。** Swift + AppKit，不用 SwiftUI，无第三方依赖。一个 DMG、一个应用包，引擎就在里面，别的什么都不用装。
 - **智能解压。** macOS 独有的命令：看归档顶层结构，决定是新建「归档名」文件夹装进去，还是直接解到当前目录。
 - **融入 macOS。** 五项 Finder 服务、文件可拖进拖出、归档类型以备选身份注册——不会抢走你现在的默认程序。
 
@@ -69,12 +72,11 @@
 ## 文档
 
 - [使用说明](docs/USAGE.zh-CN.md) —— Finder 服务、智能解压规则、覆盖行为、启动位置、隐藏项、快捷键、卸载。
-- [English README](README.md) and [User guide](docs/USAGE.md)
 - [开发笔记](DEVELOPING.md) —— 源码结构、构建与自检脚本、自动化参数。
 
 ## 从源码构建
 
-需要 Xcode 命令行工具，以及跑构建脚本用的 Python 3。
+没有第三方依赖。构建需要 Xcode 命令行工具，打包脚本另外用到 Python 3。
 
 ```sh
 git clone https://github.com/Tom13908/7-Zip-File-Manager-for-macOS.git
