@@ -13,6 +13,7 @@ vendor/               7-Zip 官方源码，构建时下载，不签入
 build/                产物
 screenshots/          早期截图，含本机路径，已排除在仓库外
 images/               README 用的配图
+docs/                 用户手册（README 的详细版，中英文各一份）
 ```
 
 ## 构建
